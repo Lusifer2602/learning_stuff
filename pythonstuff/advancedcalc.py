@@ -26,7 +26,7 @@ def get_int(prompt):
 def power():
     num = get_float("Number: ")
     exp = get_float("Power: ")
-    print("Result =", num ** exp)
+    print(f"Result = {num ** exp:.3f}")
 
 
 def remainder():
@@ -37,7 +37,7 @@ def remainder():
         print("Cannot divide by zero.")
         return
 
-    print("Remainder =", num % div)
+    print(f"Remainder = {num % div:.3f}")
 
 
 def square_root():
@@ -47,7 +47,7 @@ def square_root():
         print("Cannot square-root a negative number.")
         return
 
-    print("Result =", math.sqrt(num))
+    print(f"Result = {math.sqrt(num):.3f}")
 
 
 def nth_root():
@@ -58,7 +58,7 @@ def nth_root():
         print("Root cannot be zero.")
         return
 
-    print("Result =", num ** (1/root))
+    print(f"Result = {num ** (1/root):.3f}")
 
 
 def logarithm():
@@ -73,7 +73,7 @@ def logarithm():
         print("Invalid base.")
         return
 
-    print("Result =", math.log(num, base))
+    print(f"Result = {math.log(num, base):.3f}")
 
 
 def factorial():
@@ -127,10 +127,10 @@ def convert_angle():
     angle = get_float("Value: ")
 
     if choice == "1":
-        print("Result =", math.degrees(angle))
+        print(f"Result = {math.degrees(angle):.3f}")
 
     elif choice == "2":
-        print("Result =", math.radians(angle))
+        print(f"Result = {math.radians(angle):.3f}")
 
     else:
         print("Invalid choice.")
@@ -138,24 +138,24 @@ def convert_angle():
 
 def sine():
     angle = angle_input()
-    print("sin =", math.sin(angle))
+    print(f"sin = {math.sin(angle):.3f}")
 
 
 def cosine():
     angle = angle_input()
-    print("cos =", math.cos(angle))
+    print(f"cos = {math.cos(angle):.3f}")
 
 
 def tangent():
     angle = angle_input()
-    print("tan =", math.tan(angle))
+    print(f"tan = {math.tan(angle):.3f}")
 
 
 def inverse_sine():
     x = get_float("Value (-1 to 1): ")
 
     if -1 <= x <= 1:
-        print("Angle =", math.degrees(math.asin(x)))
+        print(f"Angle = {math.degrees(math.asin(x)):.3f}")
     else:
         print("Input must be between -1 and 1.")
 
@@ -164,14 +164,14 @@ def inverse_cosine():
     x = get_float("Value (-1 to 1): ")
 
     if -1 <= x <= 1:
-        print("Angle =", math.degrees(math.acos(x)))
+        print(f"Angle = {math.degrees(math.acos(x)):.3f}")
     else:
         print("Input must be between -1 and 1.")
 
 
 def inverse_tangent():
     x = get_float("Value: ")
-    print("Angle =", math.degrees(math.atan(x)))
+    print(f"Angle = {math.degrees(math.atan(x)):.3f}")
 
 
 # ----------------------------
@@ -185,18 +185,18 @@ def area_circle():
         print("Radius cannot be negative.")
         return
 
-    print("Area =", math.pi * r * r)
+    print(f"Area = {math.pi * r * r:.3f}")
 
 
 def area_square():
     s = get_float("Side: ")
-    print("Area =", s * s)
+    print(f"Area = {s * s:.3f}")
 
 
 def area_rectangle():
     l = get_float("Length: ")
     b = get_float("Breadth: ")
-    print("Area =", l * b)
+    print(f"Area = {l * b:.3f}")
 
 
 def area_triangle():
@@ -214,21 +214,20 @@ def area_triangle():
         s*(s-a)*(s-b)*(s-c)
     )
 
-    print("Area =", area)
+    print(f"Area = {area:.3f}")
 
 
 def sphere_surface_area():
     r = get_float("Radius: ")
-    print("Surface Area =", 4 * math.pi * r**2)
+    print(f"Surface Area = {4 * math.pi * r**2:.3f}")
 
 
 def cylinder_surface_area():
     r = get_float("Radius: ")
     h = get_float("Height: ")
 
-    print(
-        "Surface Area =",
-        2 * math.pi * r * (r + h)
+    print (
+            f"Surface Area = {2 * math.pi * r * (r + h):.3f}"
     )
 
 
