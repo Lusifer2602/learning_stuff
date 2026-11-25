@@ -1,0 +1,2 @@
+This text has been written using the openfiles.py script.
+This is new text from withopen.py file in this dir.
