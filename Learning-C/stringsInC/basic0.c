@@ -1,4 +1,5 @@
 #include<stdio.h>
+#include<string.h>
 //We are learning to work with strings in C
 int main() {
     char first[]="Bosswhopper";
