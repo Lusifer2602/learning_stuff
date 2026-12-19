@@ -11,7 +11,9 @@ int main() {
         printf("Char %d is %c\n", i, first[i]);
     }
 
-    printf("Length of the string without using sizeof is %d\n", int strlen(first));
+    printf("Length of the string without using sizeof is %zu\n", strlen(first));
+
+    printf("The input is : %s\n", first);
     return 0;
 }
 

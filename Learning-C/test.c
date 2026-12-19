@@ -33,8 +33,8 @@ int main(){
         else {continue;}
     }   
 
-    if(lol[i]==0) {printf("0 found in the array");}
-    else{printf("0 not found in the array");}
+    if(lol[i]==0) {printf("0 found in the array\n");}
+    else{printf("0 not found in the array\n");}
 
 return 0;
 }
